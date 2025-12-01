@@ -1,0 +1,9 @@
+streamlit                                                                                                                      
+pandas                                                                                                                         
+numpy                                                                                                                          
+altair                                                                                                                         
+matplotlib
+google-generativeai
+sqlalchemy
+cloud-sql-python-connector[pg8000]
+pg8000
